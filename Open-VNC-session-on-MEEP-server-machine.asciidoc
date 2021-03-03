@@ -1,0 +1,20 @@
+* Activate BSC VPN
+* Open terminal in Windows (e.g., MobaXterm), connect to satu 
+----
+ssh mpausini@ssh.hca.bsc.es
+#enter the password for hca
+ssh satu
+#enter the password for hca again
+----
+* On the remote machine launch `w`, observe if there is a tightvnc server process running already, take note of the session number
+* To kill an existing session:
+----
+tightvncserver -kill :4 # kill previous sessions to restart from scratch
+----
+* To re-launch:
+----
+tightvncserver -geometry 1920x1080
+----
+
+
+
